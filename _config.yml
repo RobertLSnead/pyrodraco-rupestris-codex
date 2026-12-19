@@ -1,0 +1,28 @@
+# Site Identity & Museum Exhibit Metadata
+title: "Pyrodraco rupestris — Speculative Biology Codex"
+description: "A biomechanical, chemical, and folkloric natural history profile of a scientifically plausible cliff-dwelling fire dragon."
+author: "Robert Snead"
+
+# GitHub Pages URL Settings
+# Replace <your-username> with your GitHub username so CSS and images load properly
+url: "https://RobertLSnead.github.io"
+baseurl: "/pyrodraco-rupestris-codex"
+
+# Built-in GitHub Pages Theme
+# "jekyll-theme-tactile" gives a warm, textured parchment & natural history book feel.
+# Alternative built-in themes you can swap in:
+#   - jekyll-theme-merlot   (classic academic monograph / journal layout)
+#   - jekyll-theme-minimal  (clean museum exhibition placard style)
+theme: jekyll-theme-tactile
+
+# Plugins (jekyll-relative-links converts your .md links into live web page links)
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
+
+# Keep GitHub repo helper files out of the public website build
+exclude:
+  - LICENSE
