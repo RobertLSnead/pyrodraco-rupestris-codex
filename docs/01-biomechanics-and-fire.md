@@ -2,7 +2,7 @@
 
 [← Back to Codex Overview](../README.md)
 
-![Anatomical Profile of Pyrodraco rupestris](../assets/anatomy-diagram.png)
+![Anatomical Profile of Pyrodraco rupestris]({{ '/assets/anatomy-diagram.png' | relative_url }})
 
 ## 1. Musculature & Skeletal Engineering
 To remain under Earth's ~550 lb (~250 kg) aerodynamic ceiling for powered fliers, *Pyrodraco rupestris* relies on extreme weight-saving adaptations:
@@ -31,7 +31,7 @@ Rather than carrying heavy liquid fuel, *Pyrodraco rupestris* generates short, s
 
 ## 4. Comparative Scale (*Pyrodraco* vs. *Quetzalcoatlus* & *Homo sapiens*)
 
-![Comparative Scale and Skeletal Anatomy](../assets/scale-comparison.png)
+![Comparative Scale and Skeletal Anatomy]({{ '/assets/scale-comparison.png' | relative_url }})
 
 | Feature | Adult Human (*Homo sapiens*) | Giant Pterosaur (*Quetzalcoatlus northropi*) | Cliff Dragon (*Pyrodraco rupestris*) |
 |---|---|---|---|
